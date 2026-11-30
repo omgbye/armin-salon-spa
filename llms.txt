@@ -1,31 +1,42 @@
 # Armin Salon & Rejuvenation Center
 
-> Armin Salon & Rejuvenation Center is a full-service South Miami salon and day spa at 5910 SW 73rd Street, South Miami, Florida — hair, colour, skin, nails, and occasions under one roof, minutes from Coral Gables and Coconut Grove. To reserve, call (305) 663-7171.
+> Armin Salon & Rejuvenation Center is a full-service beauty salon, hair salon and day spa in South Miami, Florida: hair, colour, skin, nails, and occasions under one roof at 5910 SW 73rd Street, minutes from Coral Gables and Coconut Grove. To reserve, call (305) 663-7171.
 
 ## About
-- Business: Armin Salon & Rejuvenation Center (hair salon and day spa)
+- Business: Armin Salon & Rejuvenation Center
+- Type: beauty salon, hair salon, day spa, nail salon
 - Address: 5910 SW 73rd Street, South Miami, FL 33143, USA
+- Location detail: just off US-1 (South Dixie Highway) on SW 73rd Street, near Sunset Drive
+- Coordinates: 25.70321, -80.28968
 - Phone: (305) 663-7171
 - Website: https://arminsalonspamiami.com/
 - Areas served: South Miami, Coral Gables, Coconut Grove, Pinecrest, Kendall
-- Operations: run day to day by Lazaro, Director of the Salon & Spa; the salon is owned by Armin
+- Ownership: owned by Armin; run day to day by Lazaro, Director of the Salon & Spa
+- Scale: a full-service house with around twenty chairs; hair, skin and nails can be composed in a single visit
 
 ## Hours
-- Tuesday, Wednesday, Saturday: 9:00 AM – 7:00 PM
-- Thursday, Friday: 9:00 AM – 8:00 PM
+- Tuesday, Wednesday, Saturday: 9:00 AM to 7:00 PM
+- Thursday, Friday: 9:00 AM to 8:00 PM
 - Sunday, Monday: by appointment only
 
 ## Services
 - Hair: cuts, blowouts, styling
 - Colour: balayage, face-framing highlights, blonde refresh, gloss
 - Skin & Spa: facials, waxing, skin treatments
-- Nails: acrylic, dip powder, manicures, pedicures
+- Nails: manicures, pedicures, acrylic, dip powder, hand-finished nail art
 - Occasions: makeup, bridal parties, event styling
-- Products: professional keratin and hair-care lines
+- Products: professional keratin and hair-care lines carried in the salon
 - Note: the salon does not offer massage.
 
+## Common questions
+- Where is the salon located? 5910 SW 73rd Street in South Miami, Florida, just off US-1 and minutes from Coral Gables and Coconut Grove.
+- How do I book an appointment? Call (305) 663-7171. Every appointment is confirmed personally by phone.
+- What are the opening hours? Tuesday, Wednesday and Saturday 9 AM to 7 PM; Thursday and Friday 9 AM to 8 PM; Sunday and Monday by appointment only.
+- Does the salon offer massage? No. The spa side of the house is facials, waxing and skin treatments.
+- Which areas does the salon serve? South Miami, Coral Gables, Coconut Grove, Pinecrest and Kendall.
+
 ## Pages
-- [Home — South Miami Salon & Day Spa](https://arminsalonspamiami.com/): services, gallery, reviews, hours, directions
+- [Home — South Miami Salon & Day Spa](https://arminsalonspamiami.com/): services, gallery, reviews, hours, directions, common questions
 - [About](https://arminsalonspamiami.com/about): the house and its story
 - [Our Team](https://arminsalonspamiami.com/team): the salon owner and director
 - [Careers](https://arminsalonspamiami.com/careers): joining the team
@@ -40,3 +51,4 @@
 ## Good to know
 - Reservations are by phone; the salon confirms each appointment personally.
 - The salon is rated 4.6 stars across 65+ Google reviews.
+- Hair, skin and nails can be done in a single visit, in one house.
